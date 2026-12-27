@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VEXRIN AI - Shorts Maker</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#080b16;
+color:white;
+}
+header{
+padding:22px;
+text-align:center;
+background:#11172a;
+border-bottom:1px solid #252d48;
+}
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#8b5cf6;
+}
+header p{color:#aaa}
+.container{
+max-width:600px;
+margin:35px auto;
+padding:20px;
+}
+.card{
+background:#141b30;
+padding:25px;
+border-radius:18px;
+border:1px solid #303957;
+}
+h2{color:#a78bfa}
+label{
+display:block;
+margin-top:18px;
+margin-bottom:8px;
+}
+input,select{
+width:100%;
+padding:14px;
+border-radius:9px;
+border:1px solid #39435e;
+background:#090e1e;
+color:white;
+}
+button{
+width:100%;
+margin-top:22px;
+padding:15px;
+border:0;
+border-radius:10px;
+background:linear-gradient(90deg,#7c3aed,#2563eb);
+color:white;
+font-size:17px;
+font-weight:bold;
+}
+.features{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+margin-top:22px;
+}
+.feature{
+background:#141b30;
+padding:17px;
+border-radius:12px;
+text-align:center;
+color:#c4b5fd;
+}
+footer{
+text-align:center;
+padding:25px;
+color:#777;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">VEXRIN AI</div>
+<p>AI Powered YouTube Shorts Maker</p>
+</header>
+
+<div class="container">
+<div class="card">
+<h2>Create Your Shorts</h2>
+<p>Turn your YouTube videos into Shorts with AI.</p>
+
+<label>YouTube Video Link</label>
+<input type="url" id="video" placeholder="Paste YouTube URL">
+
+<label>Caption Language</label>
+<select id="language">
+<option>Hindi</option>
+<option>Hinglish</option>
+<option>English</option>
+</select>
+
+<label>Caption Font Style</label>
+<select id="font">
+<option>Bold</option>
+<option>Modern</option>
+<option>Classic</option>
+<option>Neon</option>
+<option>Gaming</option>
+</select>
+
+<button onclick="generate()">Generate Shorts</button>
+
+<p id="message"></p>
+</div>
+
+<div class="features">
+<div class="feature">🎬<br>AI Shorts Maker</div>
+<div class="feature">🔥<br>Viral Moments</div>
+<div class="feature">💬<br>Auto Captions</div>
+<div class="feature">📱<br>1080p Export</div>
+</div>
+</div>
+
+<footer>© 2026 VEXRIN AI | All Rights Reserved</footer>
+
+<script>
+function generate(){
+const url=document.getElementById("video").value;
+const message=document.getElementById("message");
+
+if(!url){
+message.innerText="Please paste a YouTube link first!";
+return;
+}
+
+message.innerText="Frontend ready! AI processing API is not connected yet.";
+}
+</script>
+
+</body>
+</html>
